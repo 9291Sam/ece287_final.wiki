@@ -1,10 +1,3 @@
 # 2D Circle Renderer
 
-A hardware circle renderer developed for the Intel DE-112 development board along with Verilog and Quartus Prime 16
-
-
-Background information <>
-Design <>
-Results <>
-Conclusions <>
-Citations <>
+A hardware 2D circle renderer developed for the Intel DE-112 FPGA development board, with functionality implemented through Verilog and Quartus Prime 16.
