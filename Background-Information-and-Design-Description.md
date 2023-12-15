@@ -4,7 +4,7 @@ The structure of our main module is based on a pixel shader, an abstraction used
 
 As this is a core building block of modern computer graphics systems, we decided to replicate this in order to not reinvent the wheel. Our module takes in an input of a position and some random bits, and then does all of the processing required for one pixel to be rendered. More specifically it calculates a hit and miss color and then decides which one to use based on whether or not that pixel intersects with a circle
 
-## Important files
+## File Descriptions
 - pixel_shader.v
     - Fixed point (Q16.16) helper modules
         - Addition
@@ -17,7 +17,7 @@ As this is a core building block of modern computer graphics systems, we decided
             - Circle Radius
             - Point on screen to test for
         - Output:
-            - Hit result?
+            - Hit result
 
     - Pixel Shader module
         - Broken down into phases
